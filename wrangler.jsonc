@@ -1,0 +1,11 @@
+{
+  "name": "dominium-makeup",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // Solo la portada pasa por worker.js; las imágenes se sirven directo.
+    "run_worker_first": ["/"]
+  }
+}
